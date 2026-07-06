@@ -1,0 +1,5 @@
+s = input("Enter string: ")
+c = input("Enter char to replace:")
+n = input("Enter new char: ")
+s = s.replace(c,n)
+print(s)
